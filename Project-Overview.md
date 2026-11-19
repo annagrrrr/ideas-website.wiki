@@ -48,10 +48,6 @@
 Дополнительные функции будут появляться по мере развития проекта.
 
 Подробнее:
-- [[О проекте](https://github.com/annagrrrr/ideas-website/wiki/Project-Overview)](Project-Overview)
-- [[Функциональность](https://github.com/annagrrrr/ideas-website/wiki/Features)](Features)
-- [[План развития](https://github.com/annagrrrr/ideas-website/wiki/Roadmap)](Roadmap)
-
----
-
-**Ideas Website — найди идею для следующего приключения.**
+- [О проекте](https://github.com/annagrrrr/ideas-website/wiki/Project-Overview)
+- [Функциональность](https://github.com/annagrrrr/ideas-website/wiki/Features)
+- [План развития](https://github.com/annagrrrr/ideas-website/wiki/Roadmap)
